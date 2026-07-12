@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "."
+    },
+    "trial_name": "log-report__X7MxLUx",
+    "trials_dir": "jobs\\2026-07-12__22-23-45",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "07d1fa51-fe70-4ba5-8f0f-72b26e86ca6c"
+}
